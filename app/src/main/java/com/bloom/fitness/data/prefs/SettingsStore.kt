@@ -11,6 +11,7 @@ import androidx.datastore.preferences.preferencesDataStore
 import com.bloom.fitness.domain.UserProfile
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
+import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "bloom_settings")
