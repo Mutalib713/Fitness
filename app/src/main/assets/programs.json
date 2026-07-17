@@ -1,0 +1,142 @@
+{
+  "programs": [
+    {
+      "id": "glute_builder",
+      "name": "Glute Builder",
+      "focus": "GLUTES",
+      "level": "Beginner",
+      "intensity": "MODERATE",
+      "description": "Rounder, firmer glutes with slow, controlled moves and a real squeeze at the top.",
+      "steps": [
+        { "exerciseId": "warmup_march", "value": 40, "restSec": 5 },
+        { "exerciseId": "squat", "value": 12, "restSec": 20 },
+        { "exerciseId": "glute_bridge", "value": 15, "restSec": 20 },
+        { "exerciseId": "donkey_kick", "value": 40, "restSec": 15 },
+        { "exerciseId": "fire_hydrant", "value": 40, "restSec": 15 },
+        { "exerciseId": "standing_kickback", "value": 40, "restSec": 15 },
+        { "exerciseId": "squat_pulse", "value": 30, "restSec": 20 },
+        { "exerciseId": "side_leg_raise", "value": 40, "restSec": 15 },
+        { "exerciseId": "glute_bridge", "value": 15, "restSec": 15 },
+        { "exerciseId": "child_pose", "value": 30, "restSec": 0 }
+      ]
+    },
+    {
+      "id": "full_body_burn",
+      "name": "Full Body Burn",
+      "focus": "FULL_BODY",
+      "level": "Beginner",
+      "intensity": "VIGOROUS",
+      "description": "A head-to-toe fat-burning mix to raise your heart rate and tone everywhere.",
+      "steps": [
+        { "exerciseId": "warmup_march", "value": 40, "restSec": 5 },
+        { "exerciseId": "jumping_jack", "value": 40, "restSec": 15 },
+        { "exerciseId": "squat", "value": 15, "restSec": 15 },
+        { "exerciseId": "knee_pushup", "value": 10, "restSec": 20 },
+        { "exerciseId": "mountain_climber", "value": 30, "restSec": 20 },
+        { "exerciseId": "lunge", "value": 40, "restSec": 15 },
+        { "exerciseId": "high_knees", "value": 30, "restSec": 20 },
+        { "exerciseId": "plank", "value": 30, "restSec": 15 },
+        { "exerciseId": "jumping_jack", "value": 30, "restSec": 15 },
+        { "exerciseId": "hamstring_stretch", "value": 30, "restSec": 0 }
+      ]
+    },
+    {
+      "id": "flat_belly",
+      "name": "Flat Belly & Core",
+      "focus": "BELLY",
+      "level": "Beginner",
+      "intensity": "MODERATE",
+      "description": "Strengthen your core and shape your waist with steady, controlled ab work.",
+      "steps": [
+        { "exerciseId": "warmup_march", "value": 30, "restSec": 5 },
+        { "exerciseId": "crunch", "value": 15, "restSec": 15 },
+        { "exerciseId": "bicycle_crunch", "value": 40, "restSec": 15 },
+        { "exerciseId": "leg_raise", "value": 12, "restSec": 20 },
+        { "exerciseId": "plank", "value": 30, "restSec": 15 },
+        { "exerciseId": "bicycle_crunch", "value": 30, "restSec": 15 },
+        { "exerciseId": "side_plank", "value": 40, "restSec": 15 },
+        { "exerciseId": "bird_dog", "value": 40, "restSec": 15 },
+        { "exerciseId": "cobra", "value": 30, "restSec": 0 }
+      ]
+    },
+    {
+      "id": "chest_lift",
+      "name": "Chest Lift & Posture",
+      "focus": "POSTURE_CHEST",
+      "level": "Beginner",
+      "intensity": "GENTLE",
+      "description": "Strengthen the chest muscles under the bust and the upper back that lifts your posture. Firms and lifts naturally - it does not change breast tissue.",
+      "steps": [
+        { "exerciseId": "arm_circles", "value": 30, "restSec": 5 },
+        { "exerciseId": "wall_pushup", "value": 12, "restSec": 20 },
+        { "exerciseId": "knee_pushup", "value": 8, "restSec": 20 },
+        { "exerciseId": "chest_squeeze", "value": 30, "restSec": 15 },
+        { "exerciseId": "shoulder_roll", "value": 30, "restSec": 10 },
+        { "exerciseId": "superman", "value": 30, "restSec": 15 },
+        { "exerciseId": "bird_dog", "value": 40, "restSec": 15 },
+        { "exerciseId": "chest_squeeze", "value": 30, "restSec": 10 },
+        { "exerciseId": "child_pose", "value": 30, "restSec": 0 }
+      ]
+    },
+    {
+      "id": "quick_hiit",
+      "name": "10-Minute HIIT",
+      "focus": "FULL_BODY",
+      "level": "Intermediate",
+      "intensity": "VIGOROUS",
+      "description": "Short, sweaty and effective for the busy days. Modify any move to low-impact.",
+      "steps": [
+        { "exerciseId": "jumping_jack", "value": 40, "restSec": 15 },
+        { "exerciseId": "high_knees", "value": 30, "restSec": 15 },
+        { "exerciseId": "mountain_climber", "value": 30, "restSec": 15 },
+        { "exerciseId": "squat", "value": 40, "restSec": 15 },
+        { "exerciseId": "jumping_jack", "value": 30, "restSec": 15 },
+        { "exerciseId": "high_knees", "value": 30, "restSec": 15 },
+        { "exerciseId": "plank", "value": 30, "restSec": 0 }
+      ]
+    },
+    {
+      "id": "face_glow",
+      "name": "Face, Neck & Glow",
+      "focus": "FACE",
+      "level": "Beginner",
+      "intensity": "GENTLE",
+      "description": "A gentle face-yoga and posture bonus. Fat loss comes from your whole-body plan - this relaxes and tones the face and neck.",
+      "steps": [
+        { "exerciseId": "shoulder_roll", "value": 30, "restSec": 5 },
+        { "exerciseId": "neck_roll", "value": 40, "restSec": 10 },
+        { "exerciseId": "chest_squeeze", "value": 30, "restSec": 10 },
+        { "exerciseId": "neck_roll", "value": 40, "restSec": 10 },
+        { "exerciseId": "child_pose", "value": 30, "restSec": 0 }
+      ]
+    },
+    {
+      "id": "warmup",
+      "name": "Quick Warm-up",
+      "focus": "FULL_BODY",
+      "level": "Beginner",
+      "intensity": "GENTLE",
+      "description": "Wake up your muscles before you begin.",
+      "steps": [
+        { "exerciseId": "warmup_march", "value": 40, "restSec": 5 },
+        { "exerciseId": "arm_circles", "value": 30, "restSec": 5 },
+        { "exerciseId": "shoulder_roll", "value": 30, "restSec": 5 },
+        { "exerciseId": "side_leg_raise", "value": 30, "restSec": 0 }
+      ]
+    },
+    {
+      "id": "stretch",
+      "name": "Cool-down Stretch",
+      "focus": "FULL_BODY",
+      "level": "Beginner",
+      "intensity": "GENTLE",
+      "description": "Ease your body down and relax.",
+      "steps": [
+        { "exerciseId": "hamstring_stretch", "value": 30, "restSec": 5 },
+        { "exerciseId": "cat_cow", "value": 40, "restSec": 5 },
+        { "exerciseId": "cobra", "value": 30, "restSec": 5 },
+        { "exerciseId": "child_pose", "value": 45, "restSec": 0 }
+      ]
+    }
+  ]
+}

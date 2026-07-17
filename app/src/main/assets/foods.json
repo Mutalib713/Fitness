@@ -1,0 +1,57 @@
+{
+  "foods": [
+    { "id": "jollof", "name": "Jollof rice", "category": "Staples", "serving": "1 cup cooked", "grams": 200, "kcal": 330, "protein": 6.0, "carbs": 58.0, "fat": 8.0 },
+    { "id": "plain_rice", "name": "Plain boiled rice", "category": "Staples", "serving": "1 cup cooked", "grams": 158, "kcal": 205, "protein": 4.3, "carbs": 45.0, "fat": 0.4 },
+    { "id": "waakye", "name": "Waakye (rice & beans)", "category": "Staples", "serving": "1 cup", "grams": 200, "kcal": 280, "protein": 9.0, "carbs": 52.0, "fat": 3.0 },
+    { "id": "banku", "name": "Banku", "category": "Staples", "serving": "1 ball", "grams": 180, "kcal": 230, "protein": 5.0, "carbs": 49.0, "fat": 1.0 },
+    { "id": "kenkey", "name": "Kenkey", "category": "Staples", "serving": "1 ball", "grams": 150, "kcal": 200, "protein": 4.0, "carbs": 44.0, "fat": 1.0 },
+    { "id": "fufu", "name": "Fufu", "category": "Staples", "serving": "1 cup", "grams": 250, "kcal": 330, "protein": 2.0, "carbs": 80.0, "fat": 0.3 },
+    { "id": "tuo_zaafi", "name": "Tuo Zaafi", "category": "Staples", "serving": "1 ball", "grams": 200, "kcal": 250, "protein": 5.0, "carbs": 55.0, "fat": 1.0 },
+    { "id": "boiled_yam", "name": "Boiled yam", "category": "Staples", "serving": "1 cup", "grams": 150, "kcal": 160, "protein": 2.0, "carbs": 38.0, "fat": 0.2 },
+    { "id": "boiled_plantain", "name": "Boiled plantain", "category": "Staples", "serving": "1 cup", "grams": 150, "kcal": 180, "protein": 1.5, "carbs": 47.0, "fat": 0.3 },
+    { "id": "sweet_potato", "name": "Boiled sweet potato", "category": "Staples", "serving": "1 cup", "grams": 150, "kcal": 180, "protein": 4.0, "carbs": 41.0, "fat": 0.3 },
+    { "id": "gari_soak", "name": "Gari (soaked)", "category": "Staples", "serving": "1 cup", "grams": 150, "kcal": 200, "protein": 1.5, "carbs": 48.0, "fat": 0.4 },
+
+    { "id": "grilled_tilapia", "name": "Grilled tilapia", "category": "Proteins", "serving": "1 medium fish", "grams": 150, "kcal": 200, "protein": 34.0, "carbs": 0.0, "fat": 7.0 },
+    { "id": "chicken_breast", "name": "Grilled chicken breast", "category": "Proteins", "serving": "1 palm (100g)", "grams": 100, "kcal": 165, "protein": 31.0, "carbs": 0.0, "fat": 3.6 },
+    { "id": "chicken_thigh", "name": "Chicken thigh (skinless)", "category": "Proteins", "serving": "1 piece (100g)", "grams": 100, "kcal": 180, "protein": 24.0, "carbs": 0.0, "fat": 9.0 },
+    { "id": "egg_boiled", "name": "Boiled egg", "category": "Proteins", "serving": "1 large egg", "grams": 50, "kcal": 78, "protein": 6.3, "carbs": 0.6, "fat": 5.3 },
+    { "id": "beans", "name": "Cooked beans (black-eyed)", "category": "Proteins", "serving": "1 cup", "grams": 170, "kcal": 200, "protein": 13.0, "carbs": 36.0, "fat": 1.0 },
+    { "id": "tin_mackerel", "name": "Tinned mackerel", "category": "Proteins", "serving": "half tin", "grams": 60, "kcal": 130, "protein": 12.0, "carbs": 0.0, "fat": 9.0 },
+    { "id": "beef_stew_lean", "name": "Lean beef (stewed)", "category": "Proteins", "serving": "1 piece (80g)", "grams": 80, "kcal": 180, "protein": 22.0, "carbs": 0.0, "fat": 10.0 },
+    { "id": "groundnuts", "name": "Groundnuts (peanuts)", "category": "Proteins", "serving": "small handful", "grams": 30, "kcal": 170, "protein": 7.0, "carbs": 5.0, "fat": 14.0 },
+    { "id": "wagashi", "name": "Wagashi (soy cheese)", "category": "Proteins", "serving": "2 pieces", "grams": 80, "kcal": 150, "protein": 12.0, "carbs": 3.0, "fat": 10.0 },
+
+    { "id": "light_soup_chicken", "name": "Light soup with chicken", "category": "Soups & Stews", "serving": "1 bowl", "grams": 300, "kcal": 190, "protein": 22.0, "carbs": 6.0, "fat": 8.0 },
+    { "id": "groundnut_soup", "name": "Groundnut soup", "category": "Soups & Stews", "serving": "1 bowl", "grams": 300, "kcal": 300, "protein": 18.0, "carbs": 12.0, "fat": 20.0 },
+    { "id": "palava", "name": "Palava sauce (kontomire)", "category": "Soups & Stews", "serving": "1 serving", "grams": 200, "kcal": 250, "protein": 12.0, "carbs": 10.0, "fat": 18.0 },
+    { "id": "okro_stew", "name": "Okro stew", "category": "Soups & Stews", "serving": "1 serving", "grams": 200, "kcal": 180, "protein": 10.0, "carbs": 8.0, "fat": 12.0 },
+    { "id": "red_red", "name": "Red-red (bean stew)", "category": "Soups & Stews", "serving": "1 cup", "grams": 250, "kcal": 360, "protein": 14.0, "carbs": 45.0, "fat": 14.0 },
+    { "id": "garden_egg_stew", "name": "Garden egg stew", "category": "Soups & Stews", "serving": "1 serving", "grams": 200, "kcal": 150, "protein": 5.0, "carbs": 9.0, "fat": 11.0 },
+    { "id": "tomato_stew", "name": "Tomato stew (light oil)", "category": "Soups & Stews", "serving": "2 tbsp", "grams": 60, "kcal": 90, "protein": 2.0, "carbs": 5.0, "fat": 7.0 },
+    { "id": "shito", "name": "Shito (pepper sauce)", "category": "Soups & Stews", "serving": "1 tbsp", "grams": 15, "kcal": 45, "protein": 1.0, "carbs": 1.0, "fat": 4.0 },
+
+    { "id": "oats", "name": "Oats porridge", "category": "Breakfast", "serving": "1 bowl (40g dry)", "grams": 200, "kcal": 160, "protein": 6.0, "carbs": 27.0, "fat": 3.0 },
+    { "id": "tom_brown", "name": "Tom Brown porridge", "category": "Breakfast", "serving": "1 bowl", "grams": 250, "kcal": 180, "protein": 6.0, "carbs": 34.0, "fat": 3.0 },
+    { "id": "koko", "name": "Hausa koko", "category": "Breakfast", "serving": "1 bowl", "grams": 250, "kcal": 150, "protein": 3.0, "carbs": 32.0, "fat": 1.0 },
+    { "id": "bread_wheat", "name": "Wholewheat bread", "category": "Breakfast", "serving": "2 slices", "grams": 60, "kcal": 150, "protein": 6.0, "carbs": 26.0, "fat": 2.0 },
+    { "id": "avocado", "name": "Avocado (pear)", "category": "Breakfast", "serving": "half", "grams": 70, "kcal": 115, "protein": 1.5, "carbs": 6.0, "fat": 11.0 },
+
+    { "id": "banana", "name": "Banana", "category": "Fruits", "serving": "1 medium", "grams": 118, "kcal": 105, "protein": 1.3, "carbs": 27.0, "fat": 0.4 },
+    { "id": "orange", "name": "Orange", "category": "Fruits", "serving": "1 medium", "grams": 130, "kcal": 62, "protein": 1.2, "carbs": 15.0, "fat": 0.2 },
+    { "id": "pawpaw", "name": "Pawpaw (papaya)", "category": "Fruits", "serving": "1 cup", "grams": 145, "kcal": 62, "protein": 0.7, "carbs": 16.0, "fat": 0.4 },
+    { "id": "pineapple", "name": "Pineapple", "category": "Fruits", "serving": "1 cup", "grams": 165, "kcal": 82, "protein": 0.9, "carbs": 22.0, "fat": 0.2 },
+    { "id": "watermelon", "name": "Watermelon", "category": "Fruits", "serving": "1 cup", "grams": 152, "kcal": 46, "protein": 0.9, "carbs": 12.0, "fat": 0.2 },
+    { "id": "mango", "name": "Mango", "category": "Fruits", "serving": "1 cup", "grams": 165, "kcal": 99, "protein": 1.4, "carbs": 25.0, "fat": 0.6 },
+
+    { "id": "garden_salad", "name": "Garden salad (light dressing)", "category": "Vegetables", "serving": "1 bowl", "grams": 150, "kcal": 80, "protein": 3.0, "carbs": 9.0, "fat": 4.0 },
+    { "id": "steamed_veg", "name": "Steamed mixed vegetables", "category": "Vegetables", "serving": "1 cup", "grams": 150, "kcal": 60, "protein": 3.0, "carbs": 11.0, "fat": 0.5 },
+    { "id": "kontomire_plain", "name": "Kontomire (steamed greens)", "category": "Vegetables", "serving": "1 cup", "grams": 120, "kcal": 55, "protein": 4.0, "carbs": 8.0, "fat": 1.0 },
+
+    { "id": "yogurt_plain", "name": "Plain yogurt", "category": "Snacks & Drinks", "serving": "1 cup", "grams": 245, "kcal": 150, "protein": 8.0, "carbs": 11.0, "fat": 8.0 },
+    { "id": "milk", "name": "Milk", "category": "Snacks & Drinks", "serving": "1 cup", "grams": 244, "kcal": 120, "protein": 8.0, "carbs": 12.0, "fat": 5.0 },
+    { "id": "tea_milk_sugar", "name": "Tea with milk & 1 sugar", "category": "Snacks & Drinks", "serving": "1 mug", "grams": 240, "kcal": 90, "protein": 3.0, "carbs": 14.0, "fat": 2.5 },
+    { "id": "koose", "name": "Koose (bean cake)", "category": "Snacks & Drinks", "serving": "3 pieces", "grams": 90, "kcal": 210, "protein": 7.0, "carbs": 18.0, "fat": 12.0 },
+    { "id": "roasted_plantain", "name": "Roasted plantain (kaakro-free)", "category": "Snacks & Drinks", "serving": "1 medium", "grams": 120, "kcal": 150, "protein": 1.3, "carbs": 39.0, "fat": 0.3 }
+  ]
+}

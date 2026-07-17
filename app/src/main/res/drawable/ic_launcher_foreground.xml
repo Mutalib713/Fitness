@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered bloom mark inside the adaptive-icon safe zone. -->
+    <group android:name="bloom" android:translateX="54" android:translateY="52">
+        <!-- Four petals -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M0,-22 C10,-22 16,-14 12,-4 C8,-12 -8,-12 -12,-4 C-16,-14 -10,-22 0,-22 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M22,0 C22,10 14,16 4,12 C12,8 12,-8 4,-12 C14,-16 22,-10 22,0 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M0,22 C-10,22 -16,14 -12,4 C-8,12 8,12 12,4 C16,14 10,22 0,22 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M-22,0 C-22,-10 -14,-16 -4,-12 C-12,-8 -12,8 -4,12 C-14,16 -22,10 -22,0 Z" />
+        <!-- Center -->
+        <path
+            android:fillColor="#FFFFE0AA"
+            android:pathData="M0,-7 A7,7 0 1,0 0,7 A7,7 0 1,0 0,-7 Z" />
+    </group>
+</vector>

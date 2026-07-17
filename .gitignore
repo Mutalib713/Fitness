@@ -1,0 +1,17 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+
+# NOTE: For this personal gift app we intentionally commit the release keystore
+# and keystore.properties so every build is signed identically and updates can
+# install over old versions. For a public/Play Store app you would NEVER do this.

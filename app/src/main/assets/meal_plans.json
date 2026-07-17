@@ -1,0 +1,74 @@
+{
+  "plans": [
+    {
+      "id": "everyday_ghana",
+      "name": "Everyday Ghana",
+      "description": "A 7-day rotation of normal, affordable Ghanaian meals built around steady weight loss and high protein. Around 1400-1600 kcal a day - adjust portions up or down to match your target.",
+      "days": [
+        {
+          "day": 1,
+          "meals": [
+            { "slot": "Breakfast", "items": [ { "foodId": "oats" }, { "foodId": "banana" }, { "foodId": "egg_boiled" } ] },
+            { "slot": "Lunch", "items": [ { "foodId": "waakye" }, { "foodId": "grilled_tilapia" }, { "foodId": "garden_salad" } ] },
+            { "slot": "Snack", "items": [ { "foodId": "yogurt_plain" } ] },
+            { "slot": "Dinner", "items": [ { "foodId": "light_soup_chicken" }, { "foodId": "boiled_yam" } ] }
+          ]
+        },
+        {
+          "day": 2,
+          "meals": [
+            { "slot": "Breakfast", "items": [ { "foodId": "koko" }, { "foodId": "koose" } ] },
+            { "slot": "Lunch", "items": [ { "foodId": "jollof" }, { "foodId": "chicken_breast" }, { "foodId": "steamed_veg" } ] },
+            { "slot": "Snack", "items": [ { "foodId": "pawpaw" }, { "foodId": "groundnuts" } ] },
+            { "slot": "Dinner", "items": [ { "foodId": "palava" }, { "foodId": "boiled_plantain" } ] }
+          ]
+        },
+        {
+          "day": 3,
+          "meals": [
+            { "slot": "Breakfast", "items": [ { "foodId": "bread_wheat" }, { "foodId": "egg_boiled", "qty": 2.0 }, { "foodId": "avocado" } ] },
+            { "slot": "Lunch", "items": [ { "foodId": "plain_rice" }, { "foodId": "okro_stew" }, { "foodId": "grilled_tilapia" } ] },
+            { "slot": "Snack", "items": [ { "foodId": "banana" } ] },
+            { "slot": "Dinner", "items": [ { "foodId": "red_red" } ] }
+          ]
+        },
+        {
+          "day": 4,
+          "meals": [
+            { "slot": "Breakfast", "items": [ { "foodId": "oats" }, { "foodId": "milk" }, { "foodId": "mango" } ] },
+            { "slot": "Lunch", "items": [ { "foodId": "banku" }, { "foodId": "okro_stew" }, { "foodId": "grilled_tilapia" } ] },
+            { "slot": "Snack", "items": [ { "foodId": "yogurt_plain" } ] },
+            { "slot": "Dinner", "items": [ { "foodId": "light_soup_chicken" }, { "foodId": "boiled_plantain" } ] }
+          ]
+        },
+        {
+          "day": 5,
+          "meals": [
+            { "slot": "Breakfast", "items": [ { "foodId": "tom_brown" }, { "foodId": "egg_boiled" }, { "foodId": "orange" } ] },
+            { "slot": "Lunch", "items": [ { "foodId": "waakye" }, { "foodId": "chicken_thigh" }, { "foodId": "garden_salad" } ] },
+            { "slot": "Snack", "items": [ { "foodId": "groundnuts" } ] },
+            { "slot": "Dinner", "items": [ { "foodId": "groundnut_soup" }, { "foodId": "fufu", "qty": 0.75 } ] }
+          ]
+        },
+        {
+          "day": 6,
+          "meals": [
+            { "slot": "Breakfast", "items": [ { "foodId": "bread_wheat" }, { "foodId": "tea_milk_sugar" }, { "foodId": "egg_boiled", "qty": 2.0 } ] },
+            { "slot": "Lunch", "items": [ { "foodId": "jollof" }, { "foodId": "grilled_tilapia" }, { "foodId": "steamed_veg" } ] },
+            { "slot": "Snack", "items": [ { "foodId": "pineapple" } ] },
+            { "slot": "Dinner", "items": [ { "foodId": "garden_egg_stew" }, { "foodId": "boiled_yam" }, { "foodId": "chicken_breast" } ] }
+          ]
+        },
+        {
+          "day": 7,
+          "meals": [
+            { "slot": "Breakfast", "items": [ { "foodId": "oats" }, { "foodId": "banana" }, { "foodId": "groundnuts" } ] },
+            { "slot": "Lunch", "items": [ { "foodId": "plain_rice" }, { "foodId": "palava" }, { "foodId": "wagashi" } ] },
+            { "slot": "Snack", "items": [ { "foodId": "watermelon" } ] },
+            { "slot": "Dinner", "items": [ { "foodId": "light_soup_chicken" }, { "foodId": "boiled_plantain" } ] }
+          ]
+        }
+      ]
+    }
+  ]
+}

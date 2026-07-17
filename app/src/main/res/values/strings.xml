@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bloom</string>
+    <string name="reminder_channel_name">Daily reminders</string>
+    <string name="reminder_channel_desc">Gentle nudges for water and workouts</string>
+</resources>
